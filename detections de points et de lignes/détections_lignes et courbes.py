@@ -12,7 +12,7 @@ import cv2 as cv
 from sklearn.cluster import DBSCAN
 from sklearn.preprocessing import StandardScaler
 
-imglinit = cv.imread("ligne2.jpg")
+imglinit = cv.imread("lignes.jpg")
 # mise à des dimensions fixes
 image_base = cv.resize(imglinit, (512, 512))
 
