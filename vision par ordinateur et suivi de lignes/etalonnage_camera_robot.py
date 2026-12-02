@@ -16,7 +16,7 @@ import cv2 as cv
 COINS_X = 8
 COINS_Y = 6
 
-# critere d'arret de la recherche
+# critere d'arret de la recherche : elle s'arrete soit après 30 iterations, soit si la précision est inférieure à 0.001
 criteria = (cv.TERM_CRITERIA_EPS + cv.TERM_CRITERIA_MAX_ITER, 30, 0.001)
 
 # print(criteria)
